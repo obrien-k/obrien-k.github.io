@@ -6,6 +6,7 @@ description: ""
 tags:
   - career path
   - recruiting
+  - culture
 categories:
   - career path
 permalink: /job-requirements/
