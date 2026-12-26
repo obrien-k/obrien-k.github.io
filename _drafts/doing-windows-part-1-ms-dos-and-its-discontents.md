@@ -3,14 +3,10 @@ layout: post
 title: "Doing Windows, Part 1: MS-DOS and Its Discontents"
 date: 2018-06-26 00:00:00 +0000
 description: "Infoworld November 1983 “Now Microsoft Does Windows”"
-categories:
-  - business
-  - microsoft
-  - operating-systems
-  - philosophy
-  - technology
-tags:
-  - wuubi
+categories: [technology]
+tags: ["microsoft", "operating-systems"]
+format: essay
+content_kind: curated
 ---
 
 ![Now Microsoft Does Windows](/assets/img/blog/posts/doing-windows-part-1-ms-dos-and-its-discontents/infoworld11.83-214x300.jpg)

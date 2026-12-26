@@ -3,15 +3,13 @@ layout: post
 title: "The Android's Dream; A Love Letter to the Bomb"
 date: 2020-06-14 00:00:00 +0000
 description: "WordPress, Orphic Inc., the Uber Googlers, BC4WP, and WhatCo.DE — five answers to one question: where do ideas fall apart?"
-tags:
-  - personal
-  - infra
-  - narrative
-categories:
-  - narrative
 image:
   path: /assets/img/blog/posts/a-universe/the-androids-dream-cover-lg.png
 permalink: /the-androids-dream/
+categories: [career]
+tags: ["software-development", "startups"]
+format: essay
+content_kind: original
 ---
 
 💡 This is part two of a long-form series where I describe my early experiences in the tech world. Each part stands alone but is chronologically cataloged for a comprehensive narrative.  

@@ -3,13 +3,10 @@ layout: post
 title: "Capsaicin Editor's Note"
 date: 2026-12-07 00:00:00 +0000
 description: ""
-tags:
-  - zine
-  - cross-post
-  - narrative
-categories:
-  - narrative
 permalink: /capsaicin-editors-note-00/
+categories: [society]
+tags: ["objectivity", "subjectivity", "publishing"]
+format: essay
 ---
 This article was written with the intention of being included with the [Zine](https://www.merriam-webster.com/dictionary/zine) ["Capsaicin"](#tbd).
 

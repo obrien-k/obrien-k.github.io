@@ -3,10 +3,10 @@ layout: post
 title: "Randomness: the Ghost in the Machine? (2014)"
 date: 2018-02-06 00:00:00 +0000
 description: "“Mine is a dizzying country in which the Lottery is a major element of reality; until this day, I have thought as little about it as about the conduct of the…"
-categories:
-  - philosophy
-tags:
-  - wuubi
+categories: [society]
+tags: ["randomness", "literature"]
+format: essay
+content_kind: curated
 ---
 
 > ![Two stick figures playing with fire](/assets/img/blog/posts/randomness-the-ghost-in-the-machine-2014/U9H0DW7.png)

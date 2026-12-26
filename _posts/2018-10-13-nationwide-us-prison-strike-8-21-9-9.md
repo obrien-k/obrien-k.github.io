@@ -3,8 +3,9 @@ layout: post
 title: "Nationwide US Prison Strike: 8/21 – 9/9"
 date: 2018-10-13 00:00:00 +0000
 description: "The following was posted on another site I frequent and only recently received permission to re-post it, albeit it late, I still think it’s important to be…"
-categories: [life]
-tags: [modern-slavery, prison-strike]
+categories: [society]
+tags: ["criminal-justice", "prison-strike"]
+content_kind: republished
 ---
 
 The following was posted on another site I frequent and only recently received permission to re-post it, albeit it late, I still think it’s important to be aware of.

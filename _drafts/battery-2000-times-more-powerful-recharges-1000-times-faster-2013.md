@@ -3,14 +3,9 @@ layout: post
 title: "Battery 2,000 times more powerful, recharges 1,000 times faster (2013)"
 date: 2018-02-16 00:00:00 +0000
 description: "The graphic illustrates a high power battery technology from the University of Illinois. Ions flow between three-dimensional micro-electrodes in a lithium ion…"
-tags:
-  - wuubi
-  - batteries
-  - lithium-ion
-categories:
-  - energy
-  - physics
-  - science
+categories: [technology]
+tags: ["batteries", "lithium-ion"]
+content_kind: curated
 ---
 
 ![University of Illinois, 3D porous microstructure lithium-ion battery](https://web.archive.org/web/20181124145950im_/https://wuu.bi/wp-content/uploads/2018/02/40072-300x154.jpg)
