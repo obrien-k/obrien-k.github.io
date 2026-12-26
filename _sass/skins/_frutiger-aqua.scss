@@ -40,9 +40,7 @@ body {
   // derives it from site.accent_color on <html>) so it tracks the skin.
   --accent-color-darkened:  rgb(0 133 178);
 
-  // Sidebar logo: white glyph + soft shadow. logo.png is black-on-alpha and the
-  // drawer is dark-backed in every skin, so this default inherits everywhere
-  // (fa-dark, VW, Anorex) unless a skin overrides it.
+  // Invert the sidebar logo and add a soft shadow.
   --logo-filter: invert(1) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.45));
 
   // Named neutral — Steel (#888B8D). A near-neutral grey used for muted text,

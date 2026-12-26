@@ -308,12 +308,13 @@ html {
 // Sidebar — glassy panel
 // =============================================================================
 
-// Site logo — logo.png is a black glyph on alpha, and the drawer is dark-backed
-// in every skin, so each skin supplies --logo-filter (typically invert + soft
-// drop-shadow) to render it light. The asset itself stays black for
-// jekyll-seo-tag / social cards. Scoped to the sidebar so any other .avatar
-// (author picture) is untouched.
+// Keep the full logo visible inside Hydejack's circular avatar box.
+// Scope these styles to the sidebar so author avatars remain unchanged.
 .sidebar-sticky .avatar {
+  box-sizing: border-box;
+  border-radius: 0;
+  object-fit: contain;
+  padding: 10px;
   filter: var(--logo-filter, none);
 }
 
