@@ -3,15 +3,12 @@ layout: post
 title: "MIRROR | RORRIM KRAD"
 date: 2026-10-01 00:00:00 +0000
 description: ""
-tags:
-  - nsfw
-  - education
-  - drugs
-categories:
-  - philosophy
 image:
   path: /assets/img/blog/posts/mirror-rorrim-krad/cover-lg.png
 permalink: /mirror-rorrim-krad/
+categories: [life]
+tags: ["psychedelics", "consciousness"]
+format: narrative
 ---
 
 [![The One awakens, looks to the agents of control, and denies their attempt to kill](/assets/img/blog/posts/mirror-rorrim-krad/neo.gif)](https://archive.org/details/exploringmatrixv00habe)

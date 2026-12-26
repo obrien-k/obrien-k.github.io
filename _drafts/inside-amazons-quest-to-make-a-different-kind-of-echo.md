@@ -3,12 +3,9 @@ layout: post
 title: "Inside Amazon’s quest to make a different kind of Echo"
 date: 2018-03-08 00:00:00 +0000
 description: "Amazon making another Echo"
-tags:
-  - wuubi
-  - smart-clock
-  - smart-tech
-categories:
-  - technology
+categories: [technology]
+tags: ["smart-devices", "amazon"]
+content_kind: curated
 ---
 
 ![](/assets/img/blog/posts/inside-amazons-quest-to-make-a-different-kind-of-echo/amazon01-1-300x169.jpg)

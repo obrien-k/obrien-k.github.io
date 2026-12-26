@@ -1,3 +1,9 @@
+---
+layout: post
+title: "Why Your Website Sucks"
+categories: [code]
+tags: ["web-design", "responsive-design"]
+---
 People complain about aspect ratios but we should strive to provide a pixel-perfect experience, that is one that's tailored for every screen-size.
 
 YouTube banner minimum requirements:

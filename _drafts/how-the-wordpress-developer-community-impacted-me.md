@@ -2,10 +2,10 @@
 layout: post
 title: "How the WordPress developer community impacted me"
 description: "Draft — WordPress, the Uber Googlers, Photoshop, and the BC4WP plugin."
-tags:
-  - code
-categories:
-  - code
+categories: [career]
+tags: ["wordpress", "software-development"]
+format: narrative
+content_kind: original
 ---
 
 ## wp

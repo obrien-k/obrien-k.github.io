@@ -3,14 +3,11 @@ layout: post
 title: "What I Hire for in an Employer"
 date: 2026-12-25 00:00:00 +0000
 description: "An Internet-friendly listicle for ten aspirations as an employer."
-tags:
-  - career path
-  - recruiting
-  - culture
-  - satire
-categories:
-  - career path
 permalink: /what-i-hire-for-in-an-employer/
+categories: [career]
+tags: ["recruiting", "workplace-culture"]
+format: satire
+content_kind: original
 ---
 
 ## An Internet-Friendly Listicle

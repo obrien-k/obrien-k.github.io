@@ -4,6 +4,9 @@ title: "Software Development Life Cycle"
 date: 2023-06-17 00:00:00 +0000
 description: "The following is copy from my journal that seems timely. 05.23.2023 20:40 — Life exists for living and while a virtual world is an imaginative thing."
 categories: [code]
+tags: ["software-development"]
+format: essay
+content_kind: original
 ---
 
 The following is copy from my journal that seems timely.  

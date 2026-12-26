@@ -3,7 +3,8 @@ layout: post
 title: "Why You Should Switch From Google Chrome to Firefox"
 date: 2018-02-06 00:00:00 +0000
 categories: [technology]
-tags: [browsers, google, mozilla]
+tags: ["browsers", "privacy"]
+content_kind: curated
 ---
 
 ![](/assets/img/blog/posts/why-you-should-switch-from-google-chrome-to-firefox/wfyblgw7ilptpp9pek8u.jpg)
