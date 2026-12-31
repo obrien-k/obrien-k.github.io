@@ -27,7 +27,7 @@ To me, "Dreaming in Code" is a current technical and cultural perspective about 
 
 ### Teenage Debugging
 
-Around the same time, I had learned of the PSP hacking community when I joined a podcast's forums and later made [what I consider my first "contribution" to the Internet on their "How-To" boards](https://web.archive.org/web/20070527021714/http://www.toosmartguys.com:80/forum/viewforum.php?f=13&sid=976942f4f481ab2ef2a363ef6bccf058). I made some music and graphics for [this episode, too](https://www.youtube.com/watch?v=KK3GvV6IM6k).
+Around the same time, I had learned of the PSP hacking community when I joined a [podcast](https://www.youtube.com/watch?v=KK3GvV6IM6k)'s forums and later made [what I consider my first "contribution" to the Internet on their "How-To" boards](https://web.archive.org/web/20070527021714/http://www.toosmartguys.com:80/forum/viewforum.php?f=13&sid=976942f4f481ab2ef2a363ef6bccf058). I made some music and graphics for [this episode, too](https://www.youtube.com/watch?v=KK3GvV6IM6k).
 
 ![A screen capture of the "Too Smart Guys" forum in 2007, from archive.org.](/assets/img/blog/posts/dreaming-in-code-lucid-dreaming/toosmartguys_guide_kai.png)
 
